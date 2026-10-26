@@ -222,6 +222,7 @@ Per entry:
 | `singleton` | Whether at most one instance may exist. Multi-instance plugins must return a distinct `uuid()` per instance. |
 | `priority` | Quick-view plugins only; lower wins when several accept the same resource. |
 | `role` | Fullscreen plugins only: `Viewer` (read-only) or `Editor`. |
+| `connections` | File panels only, optional (default `false`). `true` means the root listing is saved accounts (servers, profiles, connections) that agents use, so Commander gives it a tab in Configs → Connections, where New, Edit and Delete run through the plugin's own `contextMenuItems` and `act`. |
 
 As of 4.0.0 these are declared **only** here — no Java method mirrors them, so there is nothing for the manifest to fall out of step with.
 
