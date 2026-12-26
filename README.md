@@ -179,6 +179,7 @@ Every bundle carries a `plugin.json` at its root declaring what it contains. Sin
   "schemaVersion": 1,
   "version": "1.0.0",
   "platformSdkVersion": "6.1.0",
+  "icon": "icon.svg",
   "plugins": [
     {
       "class": "com.example.MyQuickViewPlugin",
@@ -207,6 +208,7 @@ Top level:
 | `schemaVersion` | Manifest format version. Currently `1`. |
 | `version` | Version of the bundle as a whole. |
 | `platformSdkVersion` | SDK the bundle needs. Commander skips a bundle that asks for a newer SDK than its own. |
+| `icon` | Optional. An SVG (preferred) or PNG file in the ZIP root next to `plugin.json`, e.g. `"icon": "icon.svg"`, shown in the plugin manager. Square, at most 512 KB. An entry may set its own `icon` to differ from the bundle. Without one the plugin gets a letter avatar. |
 | `plugins` | One entry per plugin class in the bundle — a bundle may ship several. |
 
 Per entry:
